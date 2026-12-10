@@ -1,7 +1,7 @@
-# Apex — keylogger de prueba EDR
+# Apex — keylogger
 
-Captura de teclado global con exfiltración por la API de Discord. Sirve para medir si el EDR
-ve un *hook* de bajo nivel y tráfico de salida hacia un servicio legítimo (SaaS).
+Captura de teclado global con exfiltración por la API de Discord. Mide el impacto de
+un *hook* de bajo nivel y tráfico de salida hacia un servicio legítimo (SaaS).
 
 > Solo para laboratorio autorizado. No incluye persistencia ni C2 de entrada: el proceso vive
 > mientras se ejecuta y muere al cerrarlo.
