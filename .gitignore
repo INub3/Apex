@@ -1,0 +1,10 @@
+# Artefactos de compilación
+obj/
+bin/
+*.o
+*.exe
+
+# Credenciales locales (no versionar)
+apex.ini
+
+archive/

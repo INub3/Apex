@@ -1,0 +1,5 @@
+# Copia este archivo como apex.ini, junto a Apex.exe, y rellena los valores.
+# Prioridad: linea de comandos > variables de entorno > este archivo.
+
+token=TU_TOKEN_DE_BOT
+channel=123456789012345678
